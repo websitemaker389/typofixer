@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "title": "2048",
+    "category": "Puzzle",
+    "thumbnail": "https://picsum.photos/seed/2048/400/300",
+    "iframeUrl": "https://play2048.co/",
+    "description": "Join the numbers and get to the 2048 tile!"
+  },
+  {
+    "id": "2",
+    "title": "Hextris",
+    "category": "Arcade",
+    "thumbnail": "https://picsum.photos/seed/hextris/400/300",
+    "iframeUrl": "https://hextris.io/",
+    "description": "Fast-paced puzzle game inspired by Tetris."
+  },
+  {
+    "id": "3",
+    "title": "Doodle Jump (Clone)",
+    "category": "Arcade",
+    "thumbnail": "https://picsum.photos/seed/doodle/400/300",
+    "iframeUrl": "https://poki.com/en/g/doodle-jump",
+    "description": "Jump as high as you can in this classic arcade game."
+  },
+  {
+    "id": "4",
+    "title": "Cookie Clicker",
+    "category": "Idle",
+    "thumbnail": "https://picsum.photos/seed/cookie/400/300",
+    "iframeUrl": "https://orteil.dashnet.org/cookieclicker/",
+    "description": "The original idle game where you bake billions of cookies."
+  },
+  {
+    "id": "5",
+    "title": "Slope",
+    "category": "Action",
+    "thumbnail": "https://picsum.photos/seed/slope/400/300",
+    "iframeUrl": "https://www.google.com/logos/2010/pacman10-i.html",
+    "description": "Classic Pacman (Placeholder for Slope as Slope often blocks iframes)."
+  },
+  {
+    "id": "6",
+    "title": "Paper.io 2",
+    "category": "IO",
+    "thumbnail": "https://picsum.photos/seed/paperio/400/300",
+    "iframeUrl": "https://paper-io.com/",
+    "description": "Capture territory and defeat your opponents."
+  }
+]
